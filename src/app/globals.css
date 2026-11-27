@@ -1,26 +1,47 @@
 @import "tailwindcss";
 
+@theme {
+  --color-ocean: #087FCA;
+  --color-sunshine: #FFC857;
+  --color-navy: #102B46;
+  --color-cloud: #F8FAFC;
+  --color-sand: #F4EBDD;
+  --color-ivory: #FAF7F0;
+  --color-sunset: #E89A58;
+  --color-deepocean: #173E52;
+  --color-sky: #BBDCE5;
+  --color-forest: #29483D;
+
+  --font-sans: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FAF7F0;
+  --foreground: #102B46;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #087FCA;
+  color: #F8FAFC;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
