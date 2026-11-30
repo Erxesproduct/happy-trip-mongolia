@@ -59,7 +59,7 @@ export function Stories() {
               {featured.title}
             </h3>
             <p className="mt-6 text-sm leading-relaxed text-ocean/65">{featured.excerpt}</p>
-            <p className="editorial-caption mt-5 text-ocean/45">Happy Trip Mongolia · Journal</p>
+            <p className="editorial-caption mt-5 text-ocean/45">Дөлгөөн Далай Аялал · Journal</p>
             <a
               href={featured.href}
               target="_blank"

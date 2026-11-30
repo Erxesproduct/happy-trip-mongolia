@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ocean: #173E52;
-  --color-deepocean: #0E2B39;
-  --color-sunshine: #E89A58;
-  --color-navy: #102B46;
-  --color-cloud: #F5F1E8;
-  --color-sand: #E8D8C3;
-  --color-ivory: #FAF7F0;
-  --color-sunset: #E89A58;
-  --color-sky: #BBDCE5;
+  --color-ocean: #073B4C;
+  --color-deepocean: #042A38;
+  --color-sunshine: #FF9861;
+  --color-navy: #073B4C;
+  --color-cloud: #F9FCFD;
+  --color-sand: #F5EADC;
+  --color-ivory: #F9FCFD;
+  --color-sunset: #FF9861;
+  --color-sky: #19B5B1;
   --color-forest: #29483D;
 
   --font-sans: "Manrope", sans-serif;
@@ -18,12 +18,12 @@
 }
 
 :root {
-  --background: #FAF7F0;
-  --foreground: #173E52;
-  --ink: #173E52;
-  --accent: #E89A58;
-  --paper: #FAF7F0;
-  --paper-line: rgba(23, 62, 82, 0.12);
+  --background: #F9FCFD;
+  --foreground: #18343D;
+  --ink: #073B4C;
+  --accent: #FF9861;
+  --paper: #F9FCFD;
+  --paper-line: rgba(7, 59, 76, 0.12);
 }
 
 html {
@@ -39,8 +39,8 @@ body {
 }
 
 ::selection {
-  background: #E89A58;
-  color: #173E52;
+  background: #FF9861;
+  color: #073B4C;
 }
 
 /* Fixed floating navbar occupies ~16px top + 76px height; keep anchors clear. */

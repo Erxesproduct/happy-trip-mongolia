@@ -29,7 +29,7 @@ export function Footer() {
         </h2>
 
         <p className="pointer-events-none mt-8 select-none text-[clamp(3.4rem,13vw,12rem)] font-extrabold leading-[0.78] tracking-[-0.06em] text-white/10">
-          HAPPY TRIP
+          ДӨЛГӨӨН ДАЛАЙ
         </p>
 
         <div className="mt-10 grid gap-10 border-t border-white/15 pt-8 text-white/80 sm:grid-cols-2 lg:grid-cols-4">

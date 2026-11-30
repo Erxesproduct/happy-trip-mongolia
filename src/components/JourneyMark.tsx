@@ -29,7 +29,7 @@ export function JourneyMark({
         <span className="h-px w-8 bg-sunset/60" />
         <span className="eyebrow text-ocean/45">{label}</span>
         <span className="h-px w-8 bg-sunset/60" />
-        <span className="coordinate text-ocean/40">HAPPY TRIP</span>
+        <span className="coordinate text-ocean/40">ДӨЛГӨӨН ДАЛАЙ</span>
       </div>
     </div>
   );

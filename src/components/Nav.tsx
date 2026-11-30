@@ -99,7 +99,7 @@ export function Nav() {
             aria-label="Мобайл цэс"
             className="paper-texture border-t border-ocean/10 px-5 pb-6 pt-4 lg:hidden"
           >
-            <p className="coordinate mb-4 text-ocean/45">HAPPY TRIP · MOBILE INDEX</p>
+            <p className="coordinate mb-4 text-ocean/45">ДӨЛГӨӨН ДАЛАЙ · MOBILE INDEX</p>
             <div className="grid gap-1">
               {items.map((it) => (
                 <a

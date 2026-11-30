@@ -29,7 +29,7 @@ export function About() {
               Бид аяллыг дурсамж болгодог.
             </h2>
             <p className="text-gray-700 mt-6 leading-relaxed">
-              Happy Trip Mongolia нь {company.description.toLowerCase()} чиглэлээр
+              Дөлгөөн Далай Аялал нь {company.description.toLowerCase()} чиглэлээр
               үйл ажиллагаа явуулдаг Монголын аяллын агентлаг юм. Бид таны
               аяллыг эхнээс нь төлөвлөж, буцах хүртэл тань дэргэд байна.
             </p>
@@ -56,7 +56,7 @@ export function About() {
           <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-gray-200">
             <Image
               src="/images/about-team.jpg"
-              alt="Happy Trip Mongolia аялагчид"
+              alt="Дөлгөөн Далай Аялал аялагчид"
               fill
               sizes="(min-width: 1024px) 50vw, 100vw"
               className="object-cover"

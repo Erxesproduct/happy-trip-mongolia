@@ -25,11 +25,11 @@ const noto = Noto_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Happy Trip Mongolia — Аяллынхаа дараагийн гайхамшигт түүхийг эхлүүлээрэй",
+  title: "Дөлгөөн Далай Аялал — Journey Beyond Horizons",
   description:
-    "Happy Trip Mongolia — Гадаад болон дотоод аялал жуулчлал, эмчилгээний аялал. Монгол, Дундад Ази, Хятад, Турк.",
+    "Дөлгөөн Далай Аялал ХХК — Гадаад болон дотоод аялал жуулчлал. Монгол, Дундад Ази.",
   openGraph: {
-    title: "Happy Trip Mongolia",
+    title: "Дөлгөөн Далай Аялал",
     description: "Дэлхий таныг хүлээж байна.",
     locale: "mn_MN",
     type: "website",

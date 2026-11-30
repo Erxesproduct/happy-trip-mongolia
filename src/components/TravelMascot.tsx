@@ -7,7 +7,7 @@ import Image from "next/image";
  */
 export function TravelMascot({
   src,
-  alt = "Happy Trip аяллын чимэг",
+  alt = "Дөлгөөн Далай аяллын чимэг",
   size = 120,
 }: {
   src?: string;

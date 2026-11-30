@@ -3,7 +3,7 @@ import Image from "next/image";
 const moments = [
   { image: "/images/moment-group.jpg", alt: "Аялагчид нисэх онгоцны буудалд", note: "Эхлэл", span: "md:col-span-5", rotate: "-rotate-2" },
   { image: "/images/moment-travelers.jpg", alt: "Аялагчид аяллын машинтай", note: "Хамтдаа", span: "md:col-span-4 md:mt-16", rotate: "rotate-1" },
-  { image: "/images/moment-gathering.jpg", alt: "Happy Trip уулзалт", note: "Уулзалт", span: "md:col-span-3", rotate: "rotate-2" },
+  { image: "/images/moment-gathering.jpg", alt: "Дөлгөөн Далай уулзалт", note: "Уулзалт", span: "md:col-span-3", rotate: "rotate-2" },
   { image: "/images/moment-lounge.jpg", alt: "Аяллын хүлээлтийн өрөө", note: "Хүлээлт", span: "md:col-span-4 md:-mt-10", rotate: "rotate-1" },
   { image: "/images/about-team.jpg", alt: "Аялагчдын бүлэг зураг", note: "Дурсамж", span: "md:col-span-5 md:mt-8", rotate: "-rotate-1" },
 ];
@@ -43,7 +43,7 @@ export function Moments() {
           ))}
 
           <div className="stamp pointer-events-none absolute -top-8 right-1 hidden rounded-sm px-4 py-2 text-[10px] font-semibold md:block">
-            HAPPY TRIP · MGL
+            ДӨЛГӨӨН ДАЛАЙ · MGL
           </div>
         </div>
       </div>

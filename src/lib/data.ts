@@ -1,15 +1,17 @@
 export const company = {
-  name: "Happy Trip Mongolia",
-  tagline: "Collect Moments, Not Things.",
-  description: "Гадаад болон дотоод аялал жуулчлал, эмчилгээний аялал",
-  phone: "8908 0839",
-  phoneHref: "tel:+97689080839",
-  phone2: "7711 0839",
-  phone2Href: "tel:+97677110839",
-  email: "happytripmongolia@gmail.com",
-  address: "Юнион бюлдинг, С блок, 11 давхар, 1107 тоот, Улаанбаатар",
-  facebook: "https://www.facebook.com/HappyTripMongoliaTravel/",
-  instagram: "https://www.instagram.com/happytripmongolia/",
+  name: "Дөлгөөн Далай Аялал",
+  tagline: "Journey Beyond Horizons",
+  description: "Гадаад болон дотоод аялал жуулчлал",
+  phone: "9912 3351",
+  phoneHref: "tel:+97699123351",
+  phone2: "7211 4283",
+  phone2Href: "tel:+97672114283",
+  phone3: "8686 3186",
+  phone3Href: "tel:+97686863186",
+  email: "dulguundalaitourcompany@gmail.com",
+  address: "Баянзүрх дүүрэг, УБ Тауэр Плас, 10 давхар, 1009 тоот",
+  facebook: "https://www.facebook.com/dulguundalaiaylal.mn",
+  instagram: "https://www.instagram.com/dulguundalaiaylal/",
 };
 
 export const destinations = [
@@ -139,7 +141,7 @@ export const stories: Story[] = [
   },
   {
     slug: "travelers",
-    tag: "Happy Trip",
+    tag: "Дөлгөөн Далай",
     title: "Аялагчдын дурсамж",
     excerpt:
       "Манай аялагчид Улаанбаатараас хөөрч, шинэ газар, шинэ найз, мартагдашгүй дурсамж бүтээсэн түүхүүд.",
