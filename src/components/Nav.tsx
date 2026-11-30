@@ -7,11 +7,12 @@ import { Menu, X } from "lucide-react";
 import { company } from "@/lib/data";
 
 const items = [
-  { href: "#destinations", label: "Аяллууд" },
-  { href: "#tours", label: "Аяллын календарь" },
-  { href: "#stories", label: "Аяллын тэмдэглэл" },
-  { href: "#about", label: "Бидний тухай" },
-  { href: "#contact", label: "Холбоо барих" },
+  { href: "#destinations", label: "Аяллууд", code: "01" },
+  { href: "#tours", label: "Аяллын календарь", code: "02" },
+  { href: "#stories", label: "Аяллын тэмдэглэл", code: "03" },
+  { href: "#moments", label: "Happy Moments", code: "04" },
+  { href: "#about", label: "Бидний тухай", code: "05" },
+  { href: "#contact", label: "Холбоо барих", code: "06" },
 ];
 
 export function Nav() {
@@ -26,76 +27,103 @@ export function Nav() {
   }, []);
 
   return (
-    <header
-      className={`sticky top-0 z-50 transition-all duration-300 ${
-        scrolled ? "bg-white shadow-md" : "bg-white/90 backdrop-blur-sm"
-      }`}
-    >
-      <div className="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between gap-3">
-        <Link href="/" className="shrink-0">
-          <Image
-            src="/logo.png"
-            alt={company.name}
-            width={200}
-            height={60}
-            className="h-8 md:h-10 w-auto object-contain"
-            priority
-          />
-        </Link>
-        <div className="hidden md:flex items-center gap-6">
-          {items.map((it) => (
-            <a
-              key={it.href}
-              href={it.href}
-              className="text-sm text-gray-600 hover:text-ocean transition-colors"
-            >
-              {it.label}
-            </a>
-          ))}
-          <a
-            href={`tel:${company.phone}`}
-            className="text-sm text-ocean font-medium"
-          >
-            {company.phone}
-          </a>
-          <a
-            href="#booking"
-            className="rounded-lg bg-ocean text-white px-5 py-2 text-sm font-medium hover:bg-deepocean transition-colors"
-          >
-            Аялал захиалах
-          </a>
-        </div>
-        <button
-          type="button"
-          onClick={() => setOpen(!open)}
-          className="md:hidden p-2 text-ocean"
-          aria-label="Цэс"
+    <header className="pointer-events-none fixed inset-x-0 top-4 z-[1000] px-7 md:top-[18px] md:px-8">
+      <div
+        className={`pointer-events-auto mx-auto max-w-[1400px] overflow-hidden rounded-[22px] border backdrop-blur-[18px] transition-[background-color,border-color,box-shadow] duration-300 ease-out ${
+          scrolled
+            ? "border-ocean/[0.12] bg-[rgba(250,247,240,0.98)] shadow-[0_18px_42px_-28px_rgba(23,62,82,0.6)]"
+            : "border-ocean/[0.08] bg-[rgba(250,247,240,0.94)] shadow-[0_10px_30px_-26px_rgba(23,62,82,0.45)]"
+        }`}
+      >
+        <div
+          className={`flex items-center justify-between gap-4 px-4 transition-[height] duration-300 ease-out md:px-7 ${
+            scrolled ? "h-[68px] md:h-[72px]" : "h-[72px] md:h-[76px]"
+          }`}
         >
-          {open ? <X size={24} /> : <Menu size={24} />}
-        </button>
-      </div>
+          <Link href="/" className="shrink-0" aria-label={company.name}>
+            <Image
+              src="/logo.png"
+              alt={company.name}
+              width={200}
+              height={60}
+              className="h-9 w-auto object-contain md:h-11"
+              priority
+            />
+          </Link>
 
-      {open && (
-        <nav className="md:hidden bg-white border-t border-gray-100 px-4 py-4 flex flex-col gap-3">
-          {items.map((it) => (
+          <nav className="hidden items-center gap-6 lg:flex xl:gap-8" aria-label="Үндсэн цэс">
+            {items.map((it) => (
+              <a key={it.href} href={it.href} className="nav-link whitespace-nowrap text-[13px] font-medium">
+                {it.label}
+              </a>
+            ))}
+          </nav>
+
+          <div className="hidden items-center gap-5 lg:flex">
+            <div className="hidden xl:block text-right leading-tight">
+              <span className="eyebrow block text-[9px] text-ocean/45">Аяллын шугам</span>
+              <a href={company.phoneHref} className="text-[13px] font-semibold text-ocean hover:text-sunset transition-colors">
+                {company.phone}
+              </a>
+            </div>
             <a
-              key={it.href}
-              href={it.href}
-              onClick={() => setOpen(false)}
-              className="text-gray-700 hover:text-ocean py-2 border-b border-gray-50"
+              href="#booking"
+              className="booking-button inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[13px] font-semibold"
             >
-              {it.label}
+              <span className="booking-button-label">Аялал захиалах</span>
+              <span className="booking-button-label text-base leading-none">↗</span>
             </a>
-          ))}
-          <a
-            href="#booking"
-            onClick={() => setOpen(false)}
-            className="rounded-lg bg-ocean text-white px-5 py-3 text-sm font-medium text-center mt-2"
+          </div>
+
+          <div className="flex items-center gap-2 lg:hidden">
+            <a
+              href="#booking"
+              className="booking-button rounded-full px-4 py-2 text-xs font-semibold"
+            >
+              <span className="booking-button-label">Захиалах</span>
+            </a>
+            <button
+              type="button"
+              onClick={() => setOpen(!open)}
+              className="p-2 text-ocean"
+              aria-label="Цэс"
+              aria-expanded={open}
+            >
+              {open ? <X size={23} strokeWidth={1.6} /> : <Menu size={23} strokeWidth={1.6} />}
+            </button>
+          </div>
+        </div>
+
+        {open && (
+          <nav
+            aria-label="Мобайл цэс"
+            className="paper-texture border-t border-ocean/10 px-5 pb-6 pt-4 lg:hidden"
           >
-            Аялал захиалах
-          </a>
-        </nav>
-      )}
+            <p className="coordinate mb-4 text-ocean/45">HAPPY TRIP · MOBILE INDEX</p>
+            <div className="grid gap-1">
+              {items.map((it) => (
+                <a
+                  key={it.href}
+                  href={it.href}
+                  onClick={() => setOpen(false)}
+                  className="flex items-baseline justify-between border-b border-ocean/10 py-3 text-ocean"
+                >
+                  <span className="font-editorial text-[26px] leading-none">{it.label}</span>
+                  <span className="coordinate text-sunset">{it.code}</span>
+                </a>
+              ))}
+            </div>
+            <div className="mt-5 flex items-center justify-between">
+              <a href={company.phoneHref} className="text-sm font-semibold text-ocean">
+                {company.phone}
+              </a>
+              <a href="#booking" onClick={() => setOpen(false)} className="text-sm font-semibold text-sunset">
+                Захиалга эхлүүлэх →
+              </a>
+            </div>
+          </nav>
+        )}
+      </div>
     </header>
   );
 }
