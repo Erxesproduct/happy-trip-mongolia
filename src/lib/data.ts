@@ -1,11 +1,17 @@
 export const company = {
-  name: "Happy Trip Mongolia",
-  tagline: "Collect Moments, Not Things.",
-  phone: "+976 9914 3722",
-  email: "info@happytrip.mn",
-  address: "Улаанбаатар, Монгол",
-  facebook: "https://www.facebook.com/HappyTripMongoliaTravel/",
-  instagram: "https://www.instagram.com/happytripmongolia/",
+  name: "Дөлгөөн Далай Аялал",
+  tagline: "Journey Beyond Horizons",
+  description: "Гадаад болон дотоод аялал жуулчлал",
+  phone: "9912 3351",
+  phoneHref: "tel:+97699123351",
+  phone2: "7211 4283",
+  phone2Href: "tel:+97672114283",
+  phone3: "8686 3186",
+  phone3Href: "tel:+97686863186",
+  email: "dulguundalaitourcompany@gmail.com",
+  address: "Баянзүрх дүүрэг, УБ Тауэр Плас, 10 давхар, 1009 тоот",
+  facebook: "https://www.facebook.com/dulguundalaiaylal.mn",
+  instagram: "https://www.instagram.com/dulguundalaiaylal/",
 };
 
 export const destinations = [
@@ -17,25 +23,129 @@ export const destinations = [
   { slug: "northern", name: "Хойд Монгол", country: "Монгол", image: "/images/dest-northern.jpg", tours: 2 },
 ];
 
-export const tours = [
-  { slug: "terelj-day", title: "Тэрэлж аялал", destination: "Тэрэлж", duration: "1 өдөр", price: "Үнэ лавлах", image: "/images/tour-terelj.jpg" },
-  { slug: "terelj-hustai", title: "Тэрэлж & Хустай", destination: "Төв", duration: "4 өдөр", price: "Үнэ лавлах", image: "/images/tour-hustai.jpg" },
-  { slug: "winter-central", title: "Өвлийн төв Монгол", destination: "Төв", duration: "6 өдөр", price: "Үнэ лавлах", image: "/images/tour-winter.jpg" },
-  { slug: "gobi-terelj", title: "Говь & Тэрэлж", destination: "Говь & Төв", duration: "7 өдөр", price: "Үнэ лавлах", image: "/images/tour-gobi.jpg" },
-  { slug: "eagle-festival", title: "Бүргэдийн баяр", destination: "Баруун & Төв", duration: "8 өдөр", price: "Үнэ лавлах", image: "/images/tour-eagle.jpg" },
-  { slug: "full-adventure", title: "Бүрэн адал явдал", destination: "Говь, Төв, Хойд", duration: "13 өдөр", price: "Үнэ лавлах", image: "/images/tour-adventure.jpg" },
+export type Tour = {
+  slug: string;
+  title: string;
+  destination: string;
+  duration: string;
+  price: string;
+  image: string;
+  badge?: string;
+};
+
+export const tours: Tour[] = [
+  {
+    slug: "terelj-day",
+    title: "Тэрэлж аялал",
+    destination: "Тэрэлж",
+    duration: "1 өдөр",
+    price: "Үнэ лавлах",
+    image: "/images/tour-terelj.jpg",
+  },
+  {
+    slug: "terelj-hustai",
+    title: "Тэрэлж & Хустай",
+    destination: "Төв",
+    duration: "4 өдөр",
+    price: "Үнэ лавлах",
+    image: "/images/tour-hustai.jpg",
+  },
+  {
+    slug: "winter-central",
+    title: "Өвлийн төв Монгол",
+    destination: "Төв",
+    duration: "6 өдөр",
+    price: "Үнэ лавлах",
+    image: "/images/tour-winter.jpg",
+  },
+  {
+    slug: "gobi-terelj",
+    title: "Говь & Тэрэлж",
+    destination: "Говь & Төв",
+    duration: "7 өдөр",
+    price: "Үнэ лавлах",
+    image: "/images/tour-gobi.jpg",
+  },
+  {
+    slug: "eagle-festival",
+    title: "Бүргэдийн баяр",
+    destination: "Баруун & Төв",
+    duration: "8 өдөр",
+    price: "Үнэ лавлах",
+    image: "/images/tour-eagle.jpg",
+    badge: "Онцлох",
+  },
+  {
+    slug: "full-adventure",
+    title: "Бүрэн адал явдал",
+    destination: "Говь, Төв, Хойд",
+    duration: "13 өдөр",
+    price: "Үнэ лавлах",
+    image: "/images/tour-adventure.jpg",
+  },
+  {
+    slug: "issykkul-wellness",
+    title: "Иссык-Куль сувилал",
+    destination: "Дундад Ази",
+    duration: "15 өдөр",
+    price: "Үнэ лавлах",
+    image: "/images/tour-issykkul.jpg",
+    badge: "Шинэ",
+  },
+  {
+    slug: "uzbekistan-kazakhstan",
+    title: "Узбекистан & Казахстан",
+    destination: "Дундад Ази",
+    duration: "8 өдөр",
+    price: "5,489,000₮",
+    image: "/images/story-uzbekistan.jpg",
+    badge: "Онцлох",
+  },
 ];
 
 export const faqs = [
-  { q: "Аяллаа хэрхэн захиалах вэ?", a: "Холбоо барих хэсгээр бидэнтэй холбогдоно уу." },
-  { q: "Аяллын үнэд юу багтдаг вэ?", a: "Үйлчилгээ бүр өөр. Дэлгэрэнгүй мэдээллийг лавлана уу." },
-  { q: "Визний үйлчилгээ үзүүлдэг үү?", a: "Тийм, шаардлагатай тохиолдолд зөвлөгөө өгнө." },
-  { q: "Аяллын төлбөрийг хэрхэн төлөх вэ?", a: "Банкны шилжүүлэг болон бусад сувгаар." },
-  { q: "Захиалгаа өөрчлөх боломжтой юу?", a: "Боломжтой, бидэнтэй холбогдоно уу." },
+  { q: "Аяллаа хэрхэн захиалах вэ?", a: "Холбоо барих хэсгийн захиалгын формоор эсвэл утсаар бидэнтэй холбогдоно уу." },
+  { q: "Аяллын үнэд юу багтдаг вэ?", a: "Аяллын төрлөөс хамаарна. Нислэг, буудал, хоол, хөтөч, тээвэр зэргийг багц бүрийн тайлбарт тусгана." },
+  { q: "Визний үйлчилгээ үзүүлдэг үү?", a: "Тийм. Гадаад аяллын визний зөвлөгөө, бичиг баримтын бүрдүүлэлтэд дэмжлэг үзүүлнэ." },
+  { q: "Аяллын төлбөрийг хэрхэн төлөх вэ?", a: "Банкны шилжүүлэг болон бусад тохирсон сувгаар төлөх боломжтой." },
+  { q: "Захиалгаа өөрчлөх боломжтой юу?", a: "Аялал эхлэхээс өмнө бидэнтэй холбогдож, боломжит хувилбарыг хамтдаа сонгоно уу." },
 ];
 
-export const stories = [
-  { title: "Говийн аялал", excerpt: "Говийн гайхамшигт байгаль...", image: "/images/story-gobi.jpg" },
-  { title: "Хөвсгөл нуур", excerpt: "Хөвсгөл нуурын эрэг дээр...", image: "/images/story-khuvsgul.jpg" },
-  { title: "Тэрэлж", excerpt: "Тэрэлжийн байгаль...", image: "/images/story-terelj.jpg" },
+export type Story = {
+  slug: string;
+  tag: string;
+  title: string;
+  excerpt: string;
+  image: string;
+  href: string;
+};
+
+export const stories: Story[] = [
+  {
+    slug: "issykkul",
+    tag: "Дундад Ази",
+    title: "Иссык-Куль сувилал",
+    excerpt:
+      "Аялал + сувилал + амралт + шоппинг. Иссык-Күл нуурын эрэгт 14 шөнө 15 өдөр амран, эрүүлжинэ.",
+    image: "/images/story-issykkul.jpg",
+    href: "https://www.instagram.com/happytripmongolia/",
+  },
+  {
+    slug: "uzbekistan",
+    tag: "Дундад Ази",
+    title: "Узбекистан & Казахстан",
+    excerpt:
+      "Самарканд, Бухара, Алматы — Торгоны замын түүх, архитектур, соёлын 8 өдрийн аялал.",
+    image: "/images/story-uzbekistan.jpg",
+    href: "https://www.instagram.com/happytripmongolia/",
+  },
+  {
+    slug: "travelers",
+    tag: "Дөлгөөн Далай",
+    title: "Аялагчдын дурсамж",
+    excerpt:
+      "Манай аялагчид Улаанбаатараас хөөрч, шинэ газар, шинэ найз, мартагдашгүй дурсамж бүтээсэн түүхүүд.",
+    image: "/images/story-travelers.jpg",
+    href: "https://www.instagram.com/happytripmongolia/",
+  },
 ];

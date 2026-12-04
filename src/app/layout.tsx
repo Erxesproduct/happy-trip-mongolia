@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Manrope, Inter } from "next/font/google";
+import { Manrope, Cormorant_Garamond, Noto_Sans } from "next/font/google";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -9,19 +9,27 @@ const manrope = Manrope({
   display: "swap",
 });
 
-const inter = Inter({
+const cormorant = Cormorant_Garamond({
   subsets: ["latin", "cyrillic"],
-  weight: ["300", "400", "500", "600"],
-  variable: "--font-inter",
+  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-cormorant",
+  display: "swap",
+});
+
+const noto = Noto_Sans({
+  subsets: ["latin", "cyrillic"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-noto",
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Happy Trip Mongolia — Аяллынхаа дараагийн гайхамшигт түүхийг эхлүүлээрэй",
+  title: "Дөлгөөн Далай Аялал — Journey Beyond Horizons",
   description:
-    "Happy Trip Mongolia — Монголын аяллын агентлаг. Дэлхийн өнцөг булан бүрээр аялаарай.",
+    "Дөлгөөн Далай Аялал ХХК — Гадаад болон дотоод аялал жуулчлал. Монгол, Дундад Ази.",
   openGraph: {
-    title: "Happy Trip Mongolia",
+    title: "Дөлгөөн Далай Аялал",
     description: "Дэлхий таныг хүлээж байна.",
     locale: "mn_MN",
     type: "website",
@@ -34,8 +42,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="mn" className={`${manrope.variable} ${inter.variable}`}>
-      <body className="font-sans antialiased">{children}</body>
+    <html
+      lang="mn"
+      className={`${manrope.variable} ${cormorant.variable} ${noto.variable}`}
+    >
+      <body className="antialiased">{children}</body>
     </html>
   );
 }

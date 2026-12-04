@@ -8,7 +8,7 @@ export function FAQ() {
   return (
     <section id="faq" className="py-20 px-6 bg-white">
       <div className="mx-auto max-w-3xl">
-        <h2 className="text-3xl md:text-5xl font-bold text-navy mb-10 text-center">
+        <h2 className="font-editorial text-[clamp(2.2rem,4.5vw,3.8rem)] font-semibold text-ocean mb-10 text-center">
           Түгээмэл асуултууд
         </h2>
         <div className="space-y-3">
